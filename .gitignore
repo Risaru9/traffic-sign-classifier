@@ -1,0 +1,9 @@
+data/
+.venv/
+__pycache__/
+saved_model/
+tfjs_model/
+reports/best_model.h5
+reports/split_manifest.csv
+reports/tfjs_*.bin
+node_modules/

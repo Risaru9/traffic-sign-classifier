@@ -1,0 +1,18 @@
+# Lingkungan yang digunakan: Python 3.10 (TensorFlow 2.10 tidak mendukung Python 3.14).
+tensorflow==2.10.1
+keras==2.10.0
+numpy==1.23.5
+protobuf==3.19.6
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+matplotlib==3.9.4
+Pillow==11.0.0
+h5py==3.11.0
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.29.5
+ipython==8.39.0
+
+# Paket GPU Windows bersifat opsional; CPU tetap dapat menjalankan notebook.
+# TFJS menggunakan exporter LayersModel di notebook, tanpa dependensi JAX/TFDF.

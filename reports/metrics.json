@@ -1,0 +1,19 @@
+{
+  "train": {
+    "loss": 0.0054858652874827385,
+    "accuracy": 0.9984062314033508
+  },
+  "validation": {
+    "loss": 0.057980041950941086,
+    "accuracy": 0.9835227727890015
+  },
+  "test": {
+    "loss": 0.14778044819831848,
+    "accuracy": 0.9663499593734741
+  },
+  "training_seconds": 822.6166419000001,
+  "epochs_completed": 40,
+  "best_epoch": 40,
+  "mandatory_accuracy_pass": true,
+  "bonus_accuracy_pass": true
+}

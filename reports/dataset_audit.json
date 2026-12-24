@@ -1,0 +1,30 @@
+{
+  "dataset": "GTSRB",
+  "source": "https://benchmark.ini.rub.de/",
+  "download_base": "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/",
+  "archives_md5": {
+    "GTSRB_Final_Training_Images.zip": "f33fd80ac59bff73c82d25ab499e03a3",
+    "GTSRB_Final_Test_Images.zip": "c7e4e6327067d32654124b0fe9e82185",
+    "GTSRB_Final_Test_GT.zip": "fe31e9c9270bbcd7b84b7f21a9d9d9e5"
+  },
+  "original_images": 51839,
+  "usable_unique_images": 51831,
+  "removed_duplicate_images": 8,
+  "train_test_duplicate_images_removed": 8,
+  "class_count": 43,
+  "original_unique_resolutions": 3338,
+  "min_width": 25,
+  "max_width": 266,
+  "min_height": 25,
+  "max_height": 232,
+  "split_counts": {
+    "train": 31372,
+    "test": 12630,
+    "validation": 7829
+  },
+  "seed": 42,
+  "split_method": "20% track per kelas dari official_train untuk validation; official_test dipertahankan",
+  "cross_split_pixel_duplicates": 0,
+  "cross_split_track_overlap": 0,
+  "preprocessing": "RGB, equalize tiap kanal dengan PIL.ImageOps.equalize, resize bilinear 32x32; nilai 0..255"
+}
